@@ -1,2 +1,2 @@
 # velocity-based-Ultrasonic-approach-detector-prototype
-Prototype system detecting approach towards a door or a restricted area using Ultrasonic distance sensor and velocity calculation with LED signaling.
+A prototype system detecting approach towards a door or a restricted area using an Ultrasonic distance sensor and velocity calculation with LED signalling.
